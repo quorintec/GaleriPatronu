@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Galeri Patronu — Gizlilik Politikası / Privacy Policy</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #090b0f;
+        --card: #12161f;
+        --border: rgba(255, 255, 255, 0.1);
+        --text: #e2e8f0;
+        --muted: #94a3b8;
+        --accent: #38bdf8;
+        --emerald: #34d399;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        background: radial-gradient(circle at top, #131b2b 0%, var(--bg) 55%);
+        color: var(--text);
+        line-height: 1.65;
+        padding: 24px 16px 64px;
+      }
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+      }
+      .header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        margin-bottom: 20px;
+        padding: 20px;
+        border-radius: 20px;
+        background: var(--card);
+        border: 1px solid var(--border);
+      }
+      h1 {
+        margin: 0;
+        font-size: 1.45rem;
+        line-height: 1.25;
+        color: #f8fafc;
+      }
+      .meta {
+        margin: 4px 0 0;
+        font-size: 0.875rem;
+        color: var(--muted);
+      }
+      .lang-switch {
+        display: inline-flex;
+        gap: 6px;
+        background: rgba(255, 255, 255, 0.04);
+        padding: 4px;
+        border-radius: 12px;
+        border: 1px solid var(--border);
+      }
+      .lang-btn {
+        border: 0;
+        background: transparent;
+        color: var(--muted);
+        padding: 6px 12px;
+        border-radius: 8px;
+        font-size: 0.85rem;
+        font-weight: 700;
+        cursor: pointer;
+      }
+      .lang-btn.active {
+        background: rgba(56, 189, 248, 0.18);
+        color: #e0f2fe;
+      }
+      section.card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 18px;
+        padding: 20px;
+        margin-bottom: 14px;
+      }
+      h2 {
+        margin: 0 0 8px;
+        font-size: 1.05rem;
+        color: var(--accent);
+      }
+      p,
+      li {
+        margin: 0 0 8px;
+        font-size: 0.95rem;
+        color: #cbd5e1;
+      }
+      ul {
+        margin: 8px 0 0;
+        padding-left: 20px;
+      }
+      li:last-child,
+      p:last-child {
+        margin-bottom: 0;
+      }
+      code {
+        background: rgba(255, 255, 255, 0.07);
+        padding: 1px 6px;
+        border-radius: 6px;
+        font-size: 0.88em;
+      }
+      a {
+        color: var(--emerald);
+        text-decoration: none;
+        font-weight: 600;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      .hidden {
+        display: none;
+      }
+      footer {
+        margin-top: 24px;
+        text-align: center;
+        font-size: 0.82rem;
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="header">
+        <div>
+          <h1>Galeri Patronu</h1>
+          <p class="meta">
+            com.otopatronu.app • Yürürlük / Effective: 03.12.2026
+          </p>
+        </div>
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button type="button" id="btn-tr" class="lang-btn active" onclick="setDocLang('tr')">
+            Türkçe
+          </button>
+          <button type="button" id="btn-en" class="lang-btn" onclick="setDocLang('en')">
+            English
+          </button>
+        </div>
+      </div>
+
+      <!-- TURKISH -->
+      <div id="content-tr">
+        <section class="card">
+          <h2>1. Genel Bakış</h2>
+          <p>
+            Bu Gizlilik Politikası, <strong>Galeri Patronu</strong> (paket kimliği:
+            <code>com.otopatronu.app</code>) mobil ve web oyununun verileri nasıl işlediğini açıklar.
+            Uygulama reklam göstermez, uygulama içi gerçek para satışı yapmaz ve kişisel kimlik
+            bilgisi talep etmez.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>2. İşlenen Veriler</h2>
+          <ul>
+            <li>
+              <strong>Cihaz İçi Oyun Verileri (Yerel Depolama):</strong> Tek oyunculu galeri bakiyeniz,
+              garajınızdaki araçlar, tamirhane seviyeniz, görevleriniz ve ses/titreşim/dil tercihleriniz
+              yalnızca kendi cihazınızda (<code>localStorage</code>) saklanır.
+            </li>
+            <li>
+              <strong>Çevrimiçi İhale ve Liderlik Verileri (Supabase):</strong> Canlı <em>İhale</em> ve
+              <em>Lig</em> (liderlik tablosu) özelliklerini kullandığınızda Supabase üzerinde otomatik olarak
+              <strong>anonim bir kullanıcı kimliği (UUID)</strong> oluşturulur. Ayrıca seçtiğiniz veya
+              otomatik atanan <strong>galeri görünen adınız</strong> (ör. <code>Galerici-xxxx</code>),
+              sunucu cüzdan/itibar değerleriniz ve açık artırma teklifleriniz oyun işleyişi amacıyla saklanır.
+            </li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h2>3. Toplanmayan Veriler</h2>
+          <p>
+            Oyun; e-posta adresi, telefon numarası, T.C. kimlik / gerçek ad-soyad, GPS konumu, kamera,
+            mikrofon, kişi listesi, reklam kimliği (Advertising ID) veya üçüncü taraf davranışsal analiz
+            verisi <strong>toplamaz</strong> ve reklam ağlarıyla paylaşmaz.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>4. Verilerin Saklanması ve Güvenlik</h2>
+          <p>
+            Sunucu tarafındaki tüm iletişim endüstri standardı <strong>HTTPS / TLS</strong> şifrelemesi ile
+            Supabase altyapısı (AB Frankfurt — <code>eu-central-1</code>) üzerinden yürütülür ve veritabanı
+            satır düzeyi güvenlik (RLS) politikaları ile korunur.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>5. Çocukların Gizliliği</h2>
+          <p>
+            Uygulama 13 yaşın altındaki çocuklara yönelik değildir ve bilerek çocuklardan kişisel veri
+            toplamaz.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>6. Veri ve Hesap Silme Hakları</h2>
+          <ul>
+            <li>
+              <strong>Yerel veriler:</strong> Oyun içinden <em>Ofis → Sıfırla</em> seçeneğini kullanarak
+              veya Android cihazınızda <em>Ayarlar → Uygulamalar → Galeri Patronu → Depolama → Verileri Temizle</em>
+              adımıyla tüm cihaz içi kayıtları anında silebilirsiniz.
+            </li>
+            <li>
+              <strong>Sunucu (Supabase) verileri:</strong> Anonim sunucu profilinizin ve liderlik tablosu
+              kaydınızın tamamen silinmesini talep etmek için oyun içindeki galeri adınızı belirterek
+              <a href="mailto:quorintec@gmail.com">quorintec@gmail.com</a> adresine e-posta gönderebilirsiniz.
+              Talepler en geç 30 gün içinde işleme alınır.
+            </li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h2>7. İletişim</h2>
+          <p>
+            Gizlilik politikası veya veri talepleriniz hakkında sorularınız için bizimle iletişime
+            geçebilirsiniz: <a href="mailto:quorintec@gmail.com">quorintec@gmail.com</a>
+          </p>
+        </section>
+      </div>
+
+      <!-- ENGLISH -->
+      <div id="content-en" class="hidden">
+        <section class="card">
+          <h2>1. Overview</h2>
+          <p>
+            This Privacy Policy explains how <strong>Galeri Patronu</strong> (package ID:
+            <code>com.otopatronu.app</code>) handles information. The game contains no third-party ads,
+            does not process real-money purchases, and does not ask you for personal contact details.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>2. Data We Process</h2>
+          <ul>
+            <li>
+              <strong>Local Game Storage:</strong> Your career cash, garage vehicles, workshop upgrades,
+              missions, and sound/haptic/language settings are stored strictly locally on your device
+              (<code>localStorage</code>).
+            </li>
+            <li>
+              <strong>Online Auctions &amp; Leaderboard (Supabase):</strong> When you use the live
+              <em>Auctions</em> or <em>Leaderboard</em> features, Supabase generates an
+              <strong>anonymous user identifier (UUID)</strong> to authenticate your session. Your chosen
+              or default <strong>display name</strong> (e.g., <code>Galerici-xxxx</code>), online wallet,
+              reputation, and auction bids are stored strictly to operate multiplayer auctions and rankings.
+            </li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h2>3. Data We Do Not Collect</h2>
+          <p>
+            We do <strong>not</strong> collect email addresses, phone numbers, real names, precise GPS
+            location, camera, microphone, contacts, Advertising IDs, or behavioral ad tracking data, and
+            we never sell or share data with advertisers.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>4. Data Security &amp; Hosting</h2>
+          <p>
+            All client-server requests are encrypted via <strong>HTTPS / TLS</strong> and hosted on
+            Supabase (EU Frankfurt — <code>eu-central-1</code>) protected by Row-Level Security (RLS).
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>5. Children&apos;s Privacy</h2>
+          <p>
+            The game is not directed at children under 13 and does not knowingly collect personal
+            information from children.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>6. Data &amp; Account Deletion</h2>
+          <ul>
+            <li>
+              <strong>Local device data:</strong> Reset your progress inside the game
+              (<em>Office → Reset</em>), clear app storage in Android settings, or uninstall the app.
+            </li>
+            <li>
+              <strong>Online server data:</strong> Because sessions are anonymous, please email
+              <a href="mailto:quorintec@gmail.com">quorintec@gmail.com</a> with your in-game display name
+              to request permanent deletion of your anonymous Supabase profile and leaderboard record.
+              Requests are processed within 30 days.
+            </li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h2>7. Contact</h2>
+          <p>
+            If you have any questions about this Privacy Policy or your data, contact us at:
+            <a href="mailto:quorintec@gmail.com">quorintec@gmail.com</a>
+          </p>
+        </section>
+      </div>
+
+      <footer>Galeri Patronu • quorintec@gmail.com</footer>
+    </main>
+
+    <script>
+      function setDocLang(lang) {
+        var isTr = lang === 'tr';
+        document.getElementById('content-tr').classList.toggle('hidden', !isTr);
+        document.getElementById('content-en').classList.toggle('hidden', isTr);
+        document.getElementById('btn-tr').classList.toggle('active', isTr);
+        document.getElementById('btn-en').classList.toggle('active', !isTr);
+        document.documentElement.lang = isTr ? 'tr' : 'en';
+      }
+      (function () {
+        var params = new URLSearchParams(window.location.search);
+        var q = params.get('lang');
+        if (q === 'en' || q === 'tr') {
+          setDocLang(q);
+          return;
+        }
+        var navLang = (navigator.language || '').toLowerCase();
+        setDocLang(navLang.indexOf('tr') === 0 ? 'tr' : 'en');
+      })();
+    </script>
+  </body>
+</html>
