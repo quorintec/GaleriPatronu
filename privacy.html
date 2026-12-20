@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Galeri Patronu — Gizlilik Politikası / Privacy Policy</title>
+    <title>Galeri Patronu — Gizlilik Politikası &amp; KVKK / Privacy Policy</title>
     <style>
       :root {
         color-scheme: dark;
@@ -14,6 +14,7 @@
         --muted: #94a3b8;
         --accent: #38bdf8;
         --emerald: #34d399;
+        --amber: #fbbf24;
       }
       * {
         box-sizing: border-box;
@@ -27,7 +28,7 @@
         padding: 24px 16px 64px;
       }
       main {
-        max-width: 760px;
+        max-width: 780px;
         margin: 0 auto;
       }
       .header {
@@ -115,6 +116,15 @@
       a:hover {
         text-decoration: underline;
       }
+      .note {
+        margin-top: 10px;
+        padding: 10px 12px;
+        border-radius: 12px;
+        background: rgba(251, 191, 36, 0.08);
+        border: 1px solid rgba(251, 191, 36, 0.25);
+        color: #fde68a;
+        font-size: 0.88rem;
+      }
       .hidden {
         display: none;
       }
@@ -132,109 +142,153 @@
         <div>
           <h1>Galeri Patronu</h1>
           <p class="meta">
-            com.otopatronu.app • Yürürlük / Effective: 03.12.2026
+            com.otopatronu.app • Yürürlük / Effective: 21.12.2026
           </p>
         </div>
         <div class="lang-switch" role="group" aria-label="Language switch">
           <button type="button" id="btn-tr" class="lang-btn active" onclick="setDocLang('tr')">
-            Türkçe
+            Türkçe (KVKK)
           </button>
           <button type="button" id="btn-en" class="lang-btn" onclick="setDocLang('en')">
-            English
+            English (GDPR)
           </button>
         </div>
       </div>
 
-      <!-- TURKISH -->
+      <!-- TURKISH (KVKK AYDINLATMA METNİ & GİZLİLİK POLİTİKASI) -->
       <div id="content-tr">
         <section class="card">
-          <h2>1. Genel Bakış</h2>
+          <h2>1. Veri Sorumlusu ve Genel Bakış</h2>
           <p>
-            Bu Gizlilik Politikası, <strong>Galeri Patronu</strong> (paket kimliği:
+            Bu Gizlilik Politikası ve 6698 sayılı Kişisel Verilerin Korunması Kanunu (<strong>KVKK</strong>)
+            Madde 10 uyarınca hazırlanan Aydınlatma Metni, <strong>Galeri Patronu</strong> (paket kimliği:
             <code>com.otopatronu.app</code>) mobil ve web oyununun verileri nasıl işlediğini açıklar.
-            Uygulama reklam göstermez, uygulama içi gerçek para satışı yapmaz ve kişisel kimlik
-            bilgisi talep etmez.
+            Veri sorumlusu iletişim adresi: <a href="mailto:quorintec@gmail.com">quorintec@gmail.com</a>.
           </p>
         </section>
 
         <section class="card">
-          <h2>2. İşlenen Veriler</h2>
+          <h2>2. İşlenen Veriler ve Hukuki Sebepler</h2>
           <ul>
             <li>
-              <strong>Cihaz İçi Oyun Verileri (Yerel Depolama):</strong> Tek oyunculu galeri bakiyeniz,
-              garajınızdaki araçlar, tamirhane seviyeniz, görevleriniz ve ses/titreşim/dil tercihleriniz
-              yalnızca kendi cihazınızda (<code>localStorage</code>) saklanır.
+              <strong>Cihaz İçi Oyun Verileri (Yerel Depolama):</strong> Kariyer bakiyeniz, garaj araçlarınız,
+              şubeleriniz, tamirhaneleriniz, görevleriniz ve ses/titreşim/dil tercihleriniz yalnızca kendi
+              cihazınızda (<code>localStorage</code>) saklanır.
             </li>
             <li>
-              <strong>Çevrimiçi İhale ve Liderlik Verileri (Supabase):</strong> Canlı <em>İhale</em> ve
-              <em>Lig</em> (liderlik tablosu) özelliklerini kullandığınızda Supabase üzerinde otomatik olarak
-              <strong>anonim bir kullanıcı kimliği (UUID)</strong> oluşturulur. Ayrıca seçtiğiniz veya
-              otomatik atanan <strong>galeri görünen adınız</strong> (ör. <code>Galerici-xxxx</code>),
-              sunucu cüzdan/itibar değerleriniz ve açık artırma teklifleriniz oyun işleyişi amacıyla saklanır.
+              <strong>Çevrimiçi İhale, Borsa ve Lig Verileri (Supabase):</strong> Galeri adınızı belirleyip
+              oyuna başladığınızda Supabase üzerinde otomatik olarak <strong>anonim bir kullanıcı kimliği
+              (UUID)</strong> oluşturulur. Seçtiğiniz <strong>galeri görünen adı</strong> (Lig tablosunda
+              herkese açık görünür), şirket değeriniz, seviyeniz, üyelik rozetiniz ve ihale teklifleriniz
+              oyun hizmetinin ifası amacıyla işlenir.
+              <div class="note">
+                Lütfen galeri adı olarak gerçek ad-soyad, telefon numarası veya kişisel bilgi girmeyiniz.
+              </div>
+            </li>
+            <li>
+              <strong>Reklam Hizmetleri (Google AdMob &amp; UMP):</strong> Oyun içi ödüllü video ve geçiş
+              reklamlarını sunmak için Google AdMob SDK kullanılır. Google AdMob; Android
+              <strong>Reklam Kimliği (Advertising ID / <code>AD_ID</code>)</strong>, IP adresinden türetilen
+              yaklaşık konum, cihaz/uygulama tanılama bilgileri ve reklam etkileşim metriklerini işleyebilir.
+              Avrupa Ekonomik Alanı (AEA), Birleşik Krallık ve İsviçre kullanıcıları için Google onaylı
+              <strong>UMP (User Messaging Platform)</strong> rıza ekranı üzerinden açık rıza alınır. VIP
+              paket sahipleri geçiş reklamı görmez. Ayrıntılar:
+              <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Gizlilik Politikası</a>.
+            </li>
+            <li>
+              <strong>Uygulama İçi Satın Almalar (Google Play Billing):</strong> Elmas, nakit, tek seferlik
+              Öncü/VIP paketleri ve pasif gelir yükseltmeleri tamamen <strong>Google Play</strong> ödeme
+              altyapısı üzerinden işlenir. Kredi/banka kartı veya fatura bilgileriniz geliştirici tarafından
+              görülmez ve saklanmaz; yalnızca satın alma doğrulama/teslimat durumu işlenir. Paketler
+              otomatik yenilenen abonelik değildir.
             </li>
           </ul>
         </section>
 
         <section class="card">
-          <h2>3. Toplanmayan Veriler</h2>
+          <h2>3. Toplanmayan Hassas Veriler</h2>
           <p>
-            Oyun; e-posta adresi, telefon numarası, T.C. kimlik / gerçek ad-soyad, GPS konumu, kamera,
-            mikrofon, kişi listesi, reklam kimliği (Advertising ID) veya üçüncü taraf davranışsal analiz
-            verisi <strong>toplamaz</strong> ve reklam ağlarıyla paylaşmaz.
+            Oyun; e-posta adresi, telefon numarası, T.C. kimlik numarası, gerçek ad-soyad, hassas GPS
+            konumu, kamera, mikrofon, rehber veya fotoğraf galerisi verilerini <strong>toplamaz</strong> ve
+            bu cihaz izinlerini istemez.
           </p>
         </section>
 
         <section class="card">
-          <h2>4. Verilerin Saklanması ve Güvenlik</h2>
+          <h2>4. Yurt Dışına Veri Aktarımı ve Güvenlik (KVKK Madde 9)</h2>
           <p>
-            Sunucu tarafındaki tüm iletişim endüstri standardı <strong>HTTPS / TLS</strong> şifrelemesi ile
-            Supabase altyapısı (AB Frankfurt — <code>eu-central-1</code>) üzerinden yürütülür ve veritabanı
-            satır düzeyi güvenlik (RLS) politikaları ile korunur.
+            Çevrimiçi oyun verileri <strong>HTTPS / TLS</strong> şifrelemesi ve Satır Düzeyi Güvenlik
+            (RLS) politikalarıyla <strong>Supabase</strong> (AB Frankfurt — <code>eu-central-1</code>)
+            sunucularında barındırılır. Reklam ve uygulama içi ödeme süreçleri kapsamında ilgili teknik
+            veriler <strong>Google Ireland Limited / Google LLC</strong> altyapılarına yurt dışına
+            aktarılabilir.
           </p>
         </section>
 
         <section class="card">
           <h2>5. Çocukların Gizliliği</h2>
           <p>
-            Uygulama 13 yaşın altındaki çocuklara yönelik değildir ve bilerek çocuklardan kişisel veri
-            toplamaz.
+            Uygulama 13 yaşın altındaki çocuklara yönelik değildir (hedef kitle 13+ / 16+) ve bilerek
+            çocuklardan kişisel veri toplamaz.
           </p>
         </section>
 
         <section class="card">
-          <h2>6. Veri ve Hesap Silme Hakları</h2>
+          <h2>6. Sanal Oyun Ekonomisi ve Konteynırlar</h2>
+          <p>
+            Oyun içindeki borsa (altın, gümüş, hisse, lüks saat), kredi, banka, nakit ve elmas birimleri
+            tamamen sanal eğlence amaçlıdır; gerçek para değeri taşımaz, gerçek paraya çevrilemez ve yatırım
+            tavsiyesi niteliğinde değildir. Konteynır (sandık) olasılık oranları ve araç havuzları satın
+            alma öncesinde uygulama içinde şeffaf şekilde gösterilir.
+          </p>
+        </section>
+
+        <section class="card" id="delete-account">
+          <h2>7. KVKK Madde 11 Haklarınız, Veri Silme ve Reklam Tercihleri</h2>
+          <p>
+            KVKK Madde 11 kapsamında; verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme,
+            düzeltilmesini veya silinmesini/yok edilmesini isteme ve itiraz etme haklarına sahipsiniz.
+          </p>
           <ul>
             <li>
-              <strong>Yerel veriler:</strong> Oyun içinden <em>Ofis → Sıfırla</em> seçeneğini kullanarak
-              veya Android cihazınızda <em>Ayarlar → Uygulamalar → Galeri Patronu → Depolama → Verileri Temizle</em>
-              adımıyla tüm cihaz içi kayıtları anında silebilirsiniz.
+              <strong>Uygulama İçinden Anında Kalıcı Silme:</strong> Oyun içinden
+              <em>Ayarlar → Gizlilik Politikası → Tüm Verilerimi ve Sunucu Profilimi Sil</em> butonuna
+              basarak hem cihazınızdaki tüm yerel verileri hem de Supabase üzerindeki anonim profil, garaj,
+              ekspertiz ve liderlik tablosu kaydınızı anında kalıcı olarak silebilir (ve ihale geçmişindeki
+              galeri adınızı anonimleştirebilirsiniz).
             </li>
             <li>
-              <strong>Sunucu (Supabase) verileri:</strong> Anonim sunucu profilinizin ve liderlik tablosu
-              kaydınızın tamamen silinmesini talep etmek için oyun içindeki galeri adınızı belirterek
-              <a href="mailto:quorintec@gmail.com">quorintec@gmail.com</a> adresine e-posta gönderebilirsiniz.
-              Talepler en geç 30 gün içinde işleme alınır.
+              <strong>E-posta ile Silme Talebi:</strong> Uygulamaya erişiminiz yoksa galeri adınızı
+              belirterek <a href="mailto:quorintec@gmail.com">quorintec@gmail.com</a> adresine e-posta
+              gönderebilirsiniz. Talepler en geç 30 gün içinde kalıcı olarak işleme alınır.
+            </li>
+            <li>
+              <strong>Reklam ve Rıza Tercihleri:</strong> Oyun içinden <em>Ayarlar → Gizlilik Politikası →
+              Reklam ve Gizlilik Tercihleri</em> seçeneğini (uygun bölgelerde) veya Android cihazınızda
+              <em>Ayarlar → Google → Reklamlar</em> menüsünü kullanarak Reklam Kimliğinizi sıfırlayabilir
+              veya silebilirsiniz.
             </li>
           </ul>
         </section>
 
         <section class="card">
-          <h2>7. İletişim</h2>
+          <h2>8. İletişim</h2>
           <p>
-            Gizlilik politikası veya veri talepleriniz hakkında sorularınız için bizimle iletişime
-            geçebilirsiniz: <a href="mailto:quorintec@gmail.com">quorintec@gmail.com</a>
+            Gizlilik politikası, KVKK başvuruları veya veri silme talepleriniz için:
+            <a href="mailto:quorintec@gmail.com">quorintec@gmail.com</a>
           </p>
         </section>
       </div>
 
-      <!-- ENGLISH -->
+      <!-- ENGLISH (PRIVACY POLICY & GDPR) -->
       <div id="content-en" class="hidden">
         <section class="card">
-          <h2>1. Overview</h2>
+          <h2>1. Data Controller &amp; Overview</h2>
           <p>
             This Privacy Policy explains how <strong>Galeri Patronu</strong> (package ID:
-            <code>com.otopatronu.app</code>) handles information. The game contains no third-party ads,
-            does not process real-money purchases, and does not ask you for personal contact details.
+            <code>com.otopatronu.app</code>) processes data under GDPR, Turkish Data Protection Law
+            (KVKK), and Google Play policies. Data controller contact:
+            <a href="mailto:quorintec@gmail.com">quorintec@gmail.com</a>.
           </p>
         </section>
 
@@ -242,16 +296,36 @@
           <h2>2. Data We Process</h2>
           <ul>
             <li>
-              <strong>Local Game Storage:</strong> Your career cash, garage vehicles, workshop upgrades,
-              missions, and sound/haptic/language settings are stored strictly locally on your device
+              <strong>Local Game Storage:</strong> Your career balance, garage vehicles, branches,
+              workshops, missions, and sound/haptic/language settings are stored locally on your device
               (<code>localStorage</code>).
             </li>
             <li>
-              <strong>Online Auctions &amp; Leaderboard (Supabase):</strong> When you use the live
-              <em>Auctions</em> or <em>Leaderboard</em> features, Supabase generates an
-              <strong>anonymous user identifier (UUID)</strong> to authenticate your session. Your chosen
-              or default <strong>display name</strong> (e.g., <code>Galerici-xxxx</code>), online wallet,
-              reputation, and auction bids are stored strictly to operate multiplayer auctions and rankings.
+              <strong>Online Auctions, Exchange &amp; Leaderboard (Supabase):</strong> Once you choose your
+              gallery name and start playing, Supabase generates an <strong>anonymous user identifier
+              (UUID)</strong>. Your chosen <strong>display name</strong> (publicly visible on the
+              Leaderboard), company valuation, level, membership badge, and live auction bids are processed
+              to operate online gameplay.
+              <div class="note">
+                Please do not enter your real name, phone number, or personal information as your public
+                gallery display name.
+              </div>
+            </li>
+            <li>
+              <strong>Advertising (Google AdMob &amp; UMP Consent):</strong> We use Google AdMob to display
+              optional rewarded video ads and interstitial ads (interstitial ads are disabled for VIP
+              members). Google AdMob may process your Android <strong>Advertising ID (<code>AD_ID</code>)</strong>,
+              approximate location derived from IP address, device/app diagnostics, and ad interaction
+              metrics. For users in the EEA, UK, and Switzerland, consent is requested and managed through
+              Google&apos;s certified <strong>User Messaging Platform (UMP)</strong> SDK. Learn more at
+              <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
+            </li>
+            <li>
+              <strong>In-App Purchases (Google Play Billing):</strong> Optional diamond packs, virtual cash
+              packs, one-time Pioneer/VIP passes, and passive income upgrades are processed securely by
+              <strong>Google Play</strong>. We never receive or store credit card or banking details—only
+              purchase verification and delivery status. Packages are one-time purchases and do not
+              auto-renew.
             </li>
           </ul>
         </section>
@@ -259,17 +333,18 @@
         <section class="card">
           <h2>3. Data We Do Not Collect</h2>
           <p>
-            We do <strong>not</strong> collect email addresses, phone numbers, real names, precise GPS
-            location, camera, microphone, contacts, Advertising IDs, or behavioral ad tracking data, and
-            we never sell or share data with advertisers.
+            We do <strong>not</strong> collect or request email addresses, phone numbers, real names,
+            government IDs, precise GPS location, camera, microphone, contacts, or photo library access.
           </p>
         </section>
 
         <section class="card">
-          <h2>4. Data Security &amp; Hosting</h2>
+          <h2>4. International Transfers &amp; Security</h2>
           <p>
             All client-server requests are encrypted via <strong>HTTPS / TLS</strong> and hosted on
-            Supabase (EU Frankfurt — <code>eu-central-1</code>) protected by Row-Level Security (RLS).
+            <strong>Supabase</strong> (EU Frankfurt — <code>eu-central-1</code>) with Row-Level Security
+            (RLS). Advertising and billing telemetry may be processed on Google Ireland Limited / Google
+            LLC infrastructure subject to Google&apos;s data protection safeguards.
           </p>
         </section>
 
@@ -282,31 +357,51 @@
         </section>
 
         <section class="card">
-          <h2>6. Data &amp; Account Deletion</h2>
+          <h2>6. Virtual Economy &amp; Randomized Containers</h2>
+          <p>
+            All in-game stock/gold/watch markets, loans, cash, and diamonds are purely virtual simulation
+            elements with no real-world monetary value and do not constitute financial advice. Container
+            drop probabilities and full item pools are transparently disclosed inside the store prior to
+            opening.
+          </p>
+        </section>
+
+        <section class="card" id="delete-account-en">
+          <h2>7. Your Rights, Data Deletion &amp; Ad Preferences</h2>
+          <p>
+            Under GDPR and KVKK, you have the right to access, rectify, erase, restrict, or object to
+            processing of your data, and to withdraw advertising consent at any time.
+          </p>
           <ul>
             <li>
-              <strong>Local device data:</strong> Reset your progress inside the game
-              (<em>Office → Reset</em>), clear app storage in Android settings, or uninstall the app.
+              <strong>Instant In-App Account &amp; Data Deletion:</strong> Open
+              <em>Settings → Privacy Policy → Delete All Data &amp; Server Profile</em> to immediately and
+              permanently erase your local save data as well as your anonymous Supabase profile, garage,
+              inspections, and leaderboard entry (and anonymize your name in auction bid history).
             </li>
             <li>
-              <strong>Online server data:</strong> Because sessions are anonymous, please email
-              <a href="mailto:quorintec@gmail.com">quorintec@gmail.com</a> with your in-game display name
-              to request permanent deletion of your anonymous Supabase profile and leaderboard record.
-              Requests are processed within 30 days.
+              <strong>Email Deletion Request:</strong> If you no longer have access to the app, email
+              <a href="mailto:quorintec@gmail.com">quorintec@gmail.com</a> with your in-game gallery name
+              to request permanent deletion. Requests are fulfilled within 30 days.
+            </li>
+            <li>
+              <strong>Ad &amp; Consent Settings:</strong> Manage ad consent anytime via
+              <em>Settings → Privacy Policy → Ad &amp; Privacy Preferences</em> (where applicable) or via
+              Android <em>Settings → Google → Ads</em> to reset or delete your Advertising ID.
             </li>
           </ul>
         </section>
 
         <section class="card">
-          <h2>7. Contact</h2>
+          <h2>8. Contact</h2>
           <p>
-            If you have any questions about this Privacy Policy or your data, contact us at:
+            For any privacy questions, GDPR/KVKK requests, or data deletion inquiries:
             <a href="mailto:quorintec@gmail.com">quorintec@gmail.com</a>
           </p>
         </section>
       </div>
 
-      <footer>Galeri Patronu • quorintec@gmail.com</footer>
+      <footer>Galeri Patronu • com.otopatronu.app • quorintec@gmail.com</footer>
     </main>
 
     <script>
